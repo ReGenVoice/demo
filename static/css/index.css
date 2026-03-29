@@ -162,3 +162,17 @@ audio{
 .table td{
   vertical-align: middle;
 }
+
+.abstract-figure {
+  margin: 1.5rem auto 0;
+  text-align: center;
+}
+
+.abstract-figure img {
+  max-width: 100%;
+  height: auto;
+}
+
+.abstract-figure figcaption {
+  margin-top: 0.75rem;
+}
